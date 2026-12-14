@@ -2,12 +2,31 @@
 
 <!-- mcp-name: io.github.karmendra8386/agent-cost-mcp-server -->
 
+[![PyPI version](https://img.shields.io/pypi/v/agent-cost-mcp-server.svg)](https://pypi.org/project/agent-cost-mcp-server/)
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.23680824-blue)](https://doi.org/10.5281/zenodo.23680824)
 [![License](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 
 An MCP server that gives agents and developers tools to **estimate, budget,
 and compare the cost of LLM work before and during a run** — the model-spend
 counterpart to AWS infrastructure cost tooling.
+
+**Who it's for:** developers and agent builders who need to know what an
+LLM run will cost — per successful task, not just per token — before and
+during the run, from inside their MCP tooling.
+
+**Proof:** version 0.1.1 on PyPI, listed on the Official MCP Registry as
+`io.github.karmendra8386/agent-cost-mcp-server`, with 5 tools over a pricing
+snapshot of 18 models (snapshot v1, 2026-10-20) — see the live demo below.
+
+**Quickstart (one command):**
+
+```bash
+claude mcp add agent-cost -- uvx agent-cost-mcp-server
+```
+
+**Links:** [PyPI](https://pypi.org/project/agent-cost-mcp-server/) ·
+[Official MCP Registry — search for `io.github.karmendra8386/agent-cost-mcp-server`](https://registry.modelcontextprotocol.io/?q=io.github.karmendra8386%2Fagent-cost-mcp-server) ·
+[awslabs/mcp PR #4807](https://github.com/awslabs/mcp/pull/4807)
 
 Agent frameworks decide for themselves how many model calls a task takes, so
 the cost of a run is usually only visible after the bill arrives. This server
